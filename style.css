@@ -1,0 +1,10 @@
+:root { --bg: #1e1e2e; --card: #2b2b3d; --disp: #181825; --btn: #3b3b52; --btn-h: #50506d; --text: #fff; }
+body { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; margin: 0; }
+.calculator { background: var(--card); padding: 20px; border-radius: 14px; width: 280px; box-shadow: 0 10px 25px rgba(0,0,0,0.35); }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-weight: 600; }
+#display { width: 100%; height: 52px; font-size: 1.5rem; text-align: right; margin-bottom: 12px; padding: 8px 10px; box-sizing: border-box; border: none; border-radius: 8px; background: var(--disp); color: var(--text); }
+.buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+button { padding: 14px; font-size: 1rem; border: none; border-radius: 8px; background: var(--btn); color: var(--text); cursor: pointer; }
+button:hover { background: var(--btn-h); }
+.equal { grid-row: span 2; background: #4caf50; color: #fff; }
+.zero { grid-column: span 2; }
