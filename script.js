@@ -19,3 +19,10 @@ function calculate() {
     display.value = "Error";
   }
 }
+
+document.addEventListener("keydown", (e) => {
+  if ("0123456789+-*/.".includes(e.key)) append(e.key);
+  else if (e.key === "Enter") { e.preventDefault(); calculate(); }
+  else if (e.key === "Backspace") deleteLast();
+  else if (e.key === "Escape") clearDisplay();
+});
