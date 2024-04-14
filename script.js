@@ -13,8 +13,17 @@ function deleteLast() {
 }
 
 function calculate() {
+  const expr = display.value.trim();
+  if (!expr) return;
   try {
-    display.value = String(Function('"use strict";return (' + display.value + ')')());
+    if (!/^[0-9+\-*/().\s]+$/.test(expr)) throw new Error("Invalid");
+    const result = Function('"use strict";return (' + expr + ')')();
+    if (!Number.isFinite(result)) {
+      display.value = "Cannot divide by 0";
+      return;
+    }
+    const rounded = Math.round(result * 1e10) / 1e10;
+    display.value = String(rounded);
   } catch {
     display.value = "Error";
   }
