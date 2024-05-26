@@ -24,6 +24,12 @@ function calculate() {
     }
     const rounded = Math.round(result * 1e10) / 1e10;
     display.value = String(rounded);
+    const list = document.getElementById("historyList");
+    if (list) {
+      const li = document.createElement("li");
+      li.textContent = expr + " = " + rounded;
+      list.prepend(li);
+    }
   } catch {
     display.value = "Error";
   }
