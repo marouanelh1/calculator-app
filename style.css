@@ -6,8 +6,7 @@ body { display: flex; justify-content: center; align-items: center; min-height: 
 .buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 button { padding: 14px; font-size: 1rem; border: none; border-radius: 8px; background: var(--btn); color: var(--text); cursor: pointer; }
 button:hover { background: var(--btn-h); }
-.equal { grid-row: span 2; background: #4caf50; color: #fff; }
-.zero { grid-column: span 2; }
+.equal { background: #4caf50; color: #fff; }
 button { transition: transform 0.1s ease, background 0.15s ease; }
 button:active { transform: scale(0.95); }
 .history { margin-top: 14px; font-size: 0.85rem; }

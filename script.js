@@ -41,3 +41,15 @@ document.addEventListener("keydown", (e) => {
   else if (e.key === "Backspace") deleteLast();
   else if (e.key === "Escape") clearDisplay();
 });
+
+function percent() {
+  const v = display.value.trim();
+  if (/^-?\d+(\.\d+)?$/.test(v)) display.value = String(parseFloat(v) / 100);
+}
+
+function toggleSign() {
+  const v = display.value.trim();
+  if (/^-?\d+(\.\d+)?$/.test(v)) {
+    display.value = v.startsWith("-") ? v.slice(1) : "-" + v;
+  }
+}
