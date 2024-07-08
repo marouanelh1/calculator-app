@@ -53,3 +53,17 @@ function toggleSign() {
     display.value = v.startsWith("-") ? v.slice(1) : "-" + v;
   }
 }
+
+const themeBtn = document.getElementById("themeBtn");
+function applyTheme(mode) {
+  document.body.classList.toggle("light", mode === "light");
+  if (themeBtn) themeBtn.textContent = mode === "light" ? "Dark" : "Light";
+}
+applyTheme(localStorage.getItem("calc-theme") || "dark");
+if (themeBtn) {
+  themeBtn.addEventListener("click", () => {
+    const next = document.body.classList.contains("light") ? "dark" : "light";
+    localStorage.setItem("calc-theme", next);
+    applyTheme(next);
+  });
+}

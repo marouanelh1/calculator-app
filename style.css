@@ -13,3 +13,5 @@ button:active { transform: scale(0.95); }
 .history h3 { margin: 0 0 6px; font-size: 0.9rem; opacity: 0.8; }
 #historyList { list-style: none; padding: 0; margin: 0; max-height: 90px; overflow-y: auto; }
 #historyList li { padding: 3px 0; border-bottom: 1px solid rgba(128,128,128,0.2); }
+body.light { --bg: #eef1f5; --card: #ffffff; --disp: #f3f4f6; --btn: #e5e7eb; --btn-h: #d1d5db; --text: #111827; }
+.theme-btn { padding: 4px 10px; font-size: 0.8rem; }
