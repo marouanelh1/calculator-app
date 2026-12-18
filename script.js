@@ -1,6 +1,11 @@
 const display = document.getElementById("display");
 
+function isMessage() {
+  return /[^0-9+\-*/().\s]/.test(display.value);
+}
+
 function append(value) {
+  if (isMessage()) display.value = "";
   display.value += value;
 }
 
@@ -9,6 +14,10 @@ function clearDisplay() {
 }
 
 function deleteLast() {
+  if (isMessage()) {
+    display.value = "";
+    return;
+  }
   display.value = display.value.slice(0, -1);
 }
 
