@@ -1,4 +1,4 @@
-# Calculator App
+# CALCULATRICE
 
 A responsive calculator built with vanilla HTML, CSS, and JavaScript.
 
