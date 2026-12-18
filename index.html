@@ -12,28 +12,28 @@
       <span>CALCULATRICE</span>
       <button id="themeBtn" class="theme-btn" type="button">Light</button>
     </div>
-    <input type="text" id="display" readonly placeholder="0">
+    <input type="text" id="display" readonly placeholder="0" aria-label="Calculator display" aria-live="polite">
     <div class="buttons">
-      <button onclick="clearDisplay()">C</button>
-      <button onclick="deleteLast()">DEL</button>
-      <button onclick="percent()">%</button>
-      <button onclick="append('/')">/</button>
+      <button onclick="clearDisplay()" aria-label="Clear">C</button>
+      <button onclick="deleteLast()" aria-label="Delete last character">DEL</button>
+      <button onclick="percent()" aria-label="Percent">%</button>
+      <button onclick="append('/')" aria-label="Divide">/</button>
       <button onclick="append('7')">7</button>
       <button onclick="append('8')">8</button>
       <button onclick="append('9')">9</button>
-      <button onclick="append('*')">*</button>
+      <button onclick="append('*')" aria-label="Multiply">*</button>
       <button onclick="append('4')">4</button>
       <button onclick="append('5')">5</button>
       <button onclick="append('6')">6</button>
-      <button onclick="append('-')">-</button>
+      <button onclick="append('-')" aria-label="Subtract">-</button>
       <button onclick="append('1')">1</button>
       <button onclick="append('2')">2</button>
       <button onclick="append('3')">3</button>
-      <button onclick="append('+')">+</button>
-      <button onclick="toggleSign()">+/-</button>
+      <button onclick="append('+')" aria-label="Add">+</button>
+      <button onclick="toggleSign()" aria-label="Toggle sign">+/-</button>
       <button onclick="append('0')">0</button>
-      <button onclick="append('.')">.</button>
-      <button onclick="calculate()" class="equal">=</button>
+      <button onclick="append('.')" aria-label="Decimal point">.</button>
+      <button onclick="calculate()" class="equal" aria-label="Equals">=</button>
     </div>
     <div class="history"><h3>History</h3><ul id="historyList"></ul></div>
   </div>
